@@ -18,7 +18,7 @@ I will provide you with a source list of the upcoming cuts. This is usually made
 
 For this example, I will be doing the service changes for Line 2 Bloor-Danforth. 
 
-#Understanding each variable
+# Understanding each variable
 
 Looking at the `routes.js` file, it might look very complicated at first! But don't worry, it's pretty simple. 
 
