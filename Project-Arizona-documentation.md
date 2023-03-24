@@ -9,3 +9,16 @@ Project Arizona requires an exhaustive list in order to account for every route,
 This website has two JavaScript files (i.e. the algorithm that runs the whole website). These are:
 * `index.js`, which reads data from `routes.js` and communicates with the `index.html` file
 * `routes.js`, which is a giant list (in more technical terms, an array) which contains every route, their frequencies, and the change in frequency.
+
+We will be focusing on `routes.js`. **Volunteering to contribute to data entry does not require prior programming experience.** 
+
+# How to data entry
+
+I will provide you with a source list of the upcoming cuts. This is usually made by the talented Steve Munro, and for this example, we will be using the [service changes for March 26, 2023](https://stevemunro.ca/2023/02/22/ttc-service-changes-for-march-26-2023-preliminary-version/). 
+
+For this example, I will be doing the service changes for Line 2 Bloor-Danforth. 
+
+#Understanding each variable
+
+Looking at the `routes.js` file, it might look very complicated at first! But don't worry, it's pretty simple. 
+
